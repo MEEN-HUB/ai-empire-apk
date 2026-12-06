@@ -1,0 +1,8 @@
+{
+  "appId": "com.meenai.empire",
+  "appName": "AI EMPIRE",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
